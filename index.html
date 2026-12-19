@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic website of Yutaka Kinoshita.">
+  <title>Yutaka Kinoshita</title>
+  <link rel="alternate" hreflang="ja" href="ja/index.html">
+  <link rel="stylesheet" href="styles.css">
+  <script src="search.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-name" href="index.html">Yutaka KINOSHITA</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="cv.html">CV</a>
+        <a href="publications.html">Publications</a>
+        <a href="presentations.html">Presentations</a>
+        <span class="language-switch" role="group" aria-label="Site language">
+          <span lang="en" aria-current="true">English</span>
+          <span aria-hidden="true">/</span>
+          <a href="ja/index.html" lang="ja" hreflang="ja">日本語</a>
+        </span>
+        <button type="button" id="open-search" hidden>Search</button>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="home">
+    <h1>Home</h1>
+    <section class="profile" aria-labelledby="profile-name">
+      <div>
+        <h2 id="profile-name"><span lang="ja">木下 豊</span> <span>KINOSHITA Yutaka</span></h2>
+        <p>Post Doctoral Fellow</p>
+        <p>Department of Materials Science and Engineering</p>
+        <p>College of Engineering, Computing and Applied Sciences</p>
+        <p>Clemson University</p>
+        <p><a href="https://orcid.org/0000-0002-1197-4068" target="_blank" rel="noopener noreferrer">ORCID</a> · <a href="https://scholar.google.com/citations?user=sgPipnMAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="https://www.linkedin.com/in/yutaka-kinoshita-b2ab16301/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+      </div>
+      <img src="portrait.png" alt="Portrait of Yutaka Kinoshita" width="339" height="431">
+    </section>
+  </main>
+  <dialog aria-labelledby="search-title">
+    <form method="dialog"><button class="close" aria-label="Close search">Close</button></form>
+    <h2 id="search-title">Search this site</h2>
+    <label for="search-query">Search terms</label>
+    <input type="search" id="search-query" autocomplete="off">
+    <p id="search-status" role="status"></p>
+    <ul id="search-results"></ul>
+  </dialog>
+</body>
+</html>
